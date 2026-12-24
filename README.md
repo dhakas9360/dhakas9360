@@ -43,7 +43,7 @@ Also: Spring Security, Spring Data JPA, Hibernate, JUnit 5, Mockito, SQL, RAG, a
 
 <p align="center"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/ratings.svg" width="840" alt="LeetCode Knight 1901, CodeChef 4 star 1837, Codeforces Expert 1663"/></p>
 
-💯 600+ DSA problems solved · 🎓 B.Tech ECE @ IIIT Allahabad (CGPA: 8.58)
+💯 800+ DSA problems solved · 🎓 B.Tech ECE @ IIIT Allahabad (CGPA: 8.58)
 
 ## 📊 GitHub activity
 
