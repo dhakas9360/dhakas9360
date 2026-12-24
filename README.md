@@ -6,7 +6,7 @@
 
 ### Backend Engineer • AI Builder • Competitive Programmer
 
-🎓 Final Year @ IIIT Allahabad (CGPA: 8.58)
+🎓  @ IIIT Allahabad (CGPA: 8.58)
 
 🚀 Building scalable backend systems, distributed architectures, and AI-powered applications.
 
