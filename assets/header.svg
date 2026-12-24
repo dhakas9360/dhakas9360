@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" role="img" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Ankit Dhaka. Backend Engineer @ Aakash Technology Innovation Lab. Java | Spring Boot | Kafka | Redis | AWS. Building AI apps with RAG and LLMs. LeetCode Knight 1901 | Codeforces Expert 1663.</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#7dcfff"/><stop offset=".55" stop-color="#bb9af7"/><stop offset="1" stop-color="#ff7ac6"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16161e"/><stop offset="1" stop-color="#251d47"/></linearGradient>
+<filter id="f" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="11"/></filter>
+<clipPath id="bar"><rect x="42" y="184" width="756" height="48" rx="10"/></clipPath></defs>
+<style>
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:.85}}.glow{animation:glow 3.5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.12}50%{opacity:.45}}.pulse{animation:pulse 2.8s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}.caret{animation:blink 1s step-end infinite}
+@keyframes type{0%{transform:translateX(0);animation-timing-function:steps(51)}9%{transform:translateX(673.2px)}21%{transform:translateX(673.2px);animation-timing-function:steps(51)}24%{transform:translateX(0)}25%{transform:translateX(0);animation-timing-function:steps(40)}34%{transform:translateX(528px)}46%{transform:translateX(528px);animation-timing-function:steps(40)}49%{transform:translateX(0)}50%{transform:translateX(0);animation-timing-function:steps(34)}59%{transform:translateX(448.8px)}71%{transform:translateX(448.8px);animation-timing-function:steps(34)}74%{transform:translateX(0)}75%{transform:translateX(0);animation-timing-function:steps(45)}84%{transform:translateX(594px)}96%{transform:translateX(594px);animation-timing-function:steps(45)}99%{transform:translateX(0)}100%{transform:translateX(0)}}.cover{animation:type 20s infinite}
+.ph{opacity:0}.ph0{opacity:1}
+@keyframes p0{0%{opacity:1}25%{opacity:0}100%{opacity:0}}.ph0{animation:p0 20s step-end infinite}
+@keyframes p1{0%{opacity:0}25%{opacity:1}50%{opacity:0}100%{opacity:0}}.ph1{animation:p1 20s step-end infinite}
+@keyframes p2{0%{opacity:0}50%{opacity:1}75%{opacity:0}100%{opacity:0}}.ph2{animation:p2 20s step-end infinite}
+@keyframes p3{0%{opacity:0}75%{opacity:1}100%{opacity:1}}.ph3{animation:p3 20s step-end infinite}
+@keyframes k0{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(90px,50px);opacity:0}}.k0{animation:k0 2.2s linear -0.0s infinite}
+@keyframes k1{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(-40px,70px);opacity:0}}.k1{animation:k1 2.7s linear -0.3s infinite}
+@keyframes k2{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(-50px,40px);opacity:0}}.k2{animation:k2 3.2s linear -0.7s infinite}
+@keyframes k3{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(70px,40px);opacity:0}}.k3{animation:k3 3.7s linear -1.0s infinite}
+@keyframes k4{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(30px,60px);opacity:0}}.k4{animation:k4 2.2s linear -1.4s infinite}
+@keyframes k5{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(-80px,40px);opacity:0}}.k5{animation:k5 2.7s linear -1.8s infinite}
+@keyframes k6{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(80px,10px);opacity:0}}.k6{animation:k6 3.2s linear -2.1s infinite}
+@keyframes k7{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate(40px,90px);opacity:0}}.k7{animation:k7 3.7s linear -2.4s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ph{opacity:0}.ph0{opacity:1}.cover{display:none}}
+</style>
+<rect x="1" y="1" width="838" height="258" rx="16" fill="url(#b)" stroke="url(#g)" stroke-width="2"/>
+<line x1="560" y1="60" x2="650" y2="110" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="690" y1="40" x2="650" y2="110" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="650" y1="110" x2="600" y2="150" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="650" y1="110" x2="720" y2="150" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="770" y1="50" x2="800" y2="110" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="800" y1="110" x2="720" y2="150" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="690" y1="40" x2="770" y2="50" stroke="#343a5e" stroke-width="1.5"/>
+<line x1="560" y1="60" x2="600" y2="150" stroke="#343a5e" stroke-width="1.5"/>
+<circle class="k0" cx="560" cy="60" r="4" fill="#7dcfff"/>
+<circle class="k1" cx="690" cy="40" r="4" fill="#bb9af7"/>
+<circle class="k2" cx="650" cy="110" r="4" fill="#ff7ac6"/>
+<circle class="k3" cx="650" cy="110" r="4" fill="#73daca"/>
+<circle class="k4" cx="770" cy="50" r="4" fill="#7dcfff"/>
+<circle class="k5" cx="800" cy="110" r="4" fill="#bb9af7"/>
+<circle class="k6" cx="690" cy="40" r="4" fill="#ff7ac6"/>
+<circle class="k7" cx="560" cy="60" r="4" fill="#73daca"/>
+<circle class="pulse" style="animation-delay:-0s" cx="560" cy="60" r="13" fill="#7dcfff" opacity=".2"/><circle cx="560" cy="60" r="6" fill="#16161e" stroke="#7dcfff" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-0.4s" cx="650" cy="110" r="13" fill="#bb9af7" opacity=".2"/><circle cx="650" cy="110" r="6" fill="#16161e" stroke="#bb9af7" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-0.8s" cx="770" cy="50" r="13" fill="#ff7ac6" opacity=".2"/><circle cx="770" cy="50" r="6" fill="#16161e" stroke="#ff7ac6" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-1.2s" cx="600" cy="150" r="13" fill="#73daca" opacity=".2"/><circle cx="600" cy="150" r="6" fill="#16161e" stroke="#73daca" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-1.6s" cx="720" cy="150" r="13" fill="#7dcfff" opacity=".2"/><circle cx="720" cy="150" r="6" fill="#16161e" stroke="#7dcfff" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-2s" cx="800" cy="110" r="13" fill="#bb9af7" opacity=".2"/><circle cx="800" cy="110" r="6" fill="#16161e" stroke="#bb9af7" stroke-width="2.5"/>
+<circle class="pulse" style="animation-delay:-2.4s" cx="690" cy="40" r="13" fill="#ff7ac6" opacity=".2"/><circle cx="690" cy="40" r="6" fill="#16161e" stroke="#ff7ac6" stroke-width="2.5"/>
+<text class="glow" x="40" y="126" font-size="82" font-weight="700" letter-spacing="-1.5" fill="url(#g)" filter="url(#f)">Ankit Dhaka</text>
+<text x="40" y="126" font-size="82" font-weight="700" letter-spacing="-1.5" fill="url(#g)">Ankit Dhaka</text>
+<rect x="41" y="183" width="758" height="50" rx="11" fill="#0f0f17" stroke="#343a5e" stroke-width="1.5"/>
+<text x="60" y="215" font-size="22" font-weight="700" fill="#73daca" font-family="Consolas, Menlo, monospace">&gt;</text>
+<g clip-path="url(#bar)"><text class="ph ph0" x="88" y="215" textLength="673.2" font-size="22" fill="#e4e8ff" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">Backend Engineer @ Aakash Technology Innovation Lab</text>
+<text class="ph ph1" x="88" y="215" textLength="528" font-size="22" fill="#e4e8ff" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">Java | Spring Boot | Kafka | Redis | AWS</text>
+<text class="ph ph2" x="88" y="215" textLength="448.8" font-size="22" fill="#e4e8ff" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">Building AI apps with RAG and LLMs</text>
+<text class="ph ph3" x="88" y="215" textLength="594" font-size="22" fill="#e4e8ff" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace">LeetCode Knight 1901 | Codeforces Expert 1663</text>
+<g class="cover"><rect x="88" y="185" width="760" height="46" fill="#0f0f17"/><rect class="caret" x="90" y="195" width="11" height="26" fill="#7dcfff"/></g></g>
+</svg>

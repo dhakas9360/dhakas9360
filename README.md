@@ -1,271 +1,62 @@
-<div align="center">
+<p><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/header.svg" width="840" alt="Ankit Dhaka. Backend Engineer at Aakash Technology Innovation Lab. Java, Spring Boot, Kafka, Redis, AWS. Building AI apps with RAG and LLMs."/></p>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="700" height="320"/>
+<p align="center">
+<a href="https://www.linkedin.com/in/ankit-dhaka-b0519a271/"><img src="https://img.shields.io/badge/LinkedIn-1a1b2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjN2RjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" alt="LinkedIn"/></a>
+<a href="mailto:dhakaankit357@gmail.com"><img src="https://img.shields.io/badge/Gmail-1a1b2e?style=for-the-badge&logo=gmail&logoColor=ff7ac6" alt="Gmail"/></a>
+<a href="https://leetcode.com/u/ankitkr14/"><img src="https://img.shields.io/badge/LeetCode-1a1b2e?style=for-the-badge&logo=leetcode&logoColor=ff9e64" alt="LeetCode"/></a>
+<a href="https://codeforces.com/profile/beastw"><img src="https://img.shields.io/badge/Codeforces-1a1b2e?style=for-the-badge&logo=codeforces&logoColor=7dcfff" alt="Codeforces"/></a>
+<a href="https://www.codechef.com/users/blackhat_koder"><img src="https://img.shields.io/badge/CodeChef-1a1b2e?style=for-the-badge&logo=codechef&logoColor=bb9af7" alt="CodeChef"/></a>
+<img src="https://komarev.com/ghpvc/?username=dhakas9360&label=Profile%20Views&color=bb9af7&style=for-the-badge" alt="Profile views"/>
+</p>
 
-# 👋 Hi, I'm Ankit Dhaka
+## 🚀 Featured projects
 
-### Backend Engineer • AI Builder • Competitive Programmer
+<p align="center">
+<a href="https://roadsidegarage.onrender.com"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-roadsidegarage.svg" width="400" alt="RoadsideGarage: book a nearby garage and track the repair. Open the live site."/></a>
+<a href="https://eazyparking-v2.vercel.app/"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-easyparking.svg" width="400" alt="Easy Parking: reserve a parking slot online, with analytics for admins. Open the live site."/></a>
+<a href="https://github.com/dhakas9360/API_testor"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-pulsewatch.svg" width="400" alt="PulseWatch: watches your APIs and emails you when one starts failing. View the code."/></a>
+<a href="https://github.com/dhakas9360/autoadvisor-ai"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-autoadvisor.svg" width="400" alt="AutoAdvisor AI: GPT answers backed by retrieval over vector embeddings. View the code."/></a>
+</p>
 
-🎓  @ IIIT Allahabad (CGPA: 8.58)
+- 🔧 **RoadsideGarage** has JWT login, role-based access and a full booking lifecycle. `Spring Boot` `Spring Security` `PostgreSQL` [Code](https://github.com/dhakas9360/Roadsidegarage)
+- 🅿️ **Easy Parking** covers slot booking and analytics dashboards. `React` `TypeScript` `Node.js` `Prisma` [Code](https://github.com/dhakas9360/se_project)
+- 📡 **PulseWatch** checks APIs on a schedule, opens an incident after 3 failures in a row and retries failed alert emails. `Java` `Spring Boot` `MySQL` `Flyway` [Code](https://github.com/dhakas9360/API_testor)
+- 🤖 **AutoAdvisor AI** is an LLM application using RAG. `Spring Boot` `OpenAI` `Redis` `AWS ECS` [Code](https://github.com/dhakas9360/autoadvisor-ai)
 
-🚀 Building scalable backend systems, distributed architectures, and AI-powered applications.
+## 💼 Software Development Engineer at Aakash Technology Innovation Lab
 
-💡 Passionate about Spring Boot, System Design, Kafka, Cloud, and Generative AI.
+I work on Phoenix, the ERP used by thousands of Aakash students.
 
-<br>
+- ⚡ Designed a Redis-powered pricing engine for thousands of course SKUs, with **P99 latency under 100 ms**
+- 🔹 Built and shipped **20+ production REST APIs**
+- 📉 Cut MySQL query latency by **30%**
+- 🔐 Built secure microservices with Spring Security and JWT
+- 📨 Integrated event-driven workflows on Kafka
 
-<img src="https://komarev.com/ghpvc/?username=dhakas9360&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+## ⚙️ Tech stack
 
-<img src="https://img.shields.io/github/followers/dhakas9360?style=for-the-badge"/>
+<p align="center"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/skills.svg" width="840" alt="Java, Spring, Kafka, Redis, MySQL, PostgreSQL, MongoDB, AWS, Docker, Nginx, Linux, Git, GitHub, Postman, Python, C++, C, JavaScript, TypeScript, Node.js, Express"/></p>
 
-<img src="https://img.shields.io/badge/LeetCode-Knight%201901-orange?style=for-the-badge"/>
+Also: Spring Security, Spring Data JPA, Hibernate, JUnit 5, Mockito, SQL, RAG, agentic AI, LangChain4j and the OpenAI API. Learning Kubernetes next.
 
-<img src="https://img.shields.io/badge/CodeChef-4★%201837-brown?style=for-the-badge"/>
+## 🏆 Competitive programming
 
-<img src="https://img.shields.io/badge/Codeforces-Expert%201663-blue?style=for-the-badge"/>
+<p align="center"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/ratings.svg" width="840" alt="LeetCode Knight 1901, CodeChef 4 star 1837, Codeforces Expert 1663"/></p>
 
-</div>
+💯 600+ DSA problems solved · 🎓 B.Tech ECE @ IIIT Allahabad (CGPA: 8.58)
 
----
+## 📊 GitHub activity
 
-# 🚀 About Me
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=dhakas9360&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhakas9360&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</p>
 
-```java
-public class AnkitDhaka {
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhakas9360/dhakas9360/output/github-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/output/github-snake.svg" alt="Snake eating my GitHub contribution graph"/>
+</picture>
+</p>
 
-    private final String role =
-        "Backend Engineer";
-
-    private final String education =
-        "B.Tech ECE @ IIIT Allahabad";
-
-    private final String currentCompany =
-        "Aakash Technology Innovation Lab";
-
-    private final String[] interests = {
-        "Distributed Systems",
-        "Microservices",
-        "Spring Boot",
-        "Kafka",
-        "Cloud Computing",
-        "Generative AI"
-    };
-
-    public String motto() {
-        return "Build scalable systems. Solve meaningful problems.";
-    }
-}
-```
-
----
-
-# 💼 Experience
-
-## 🏢 Software Development Engineer Intern
-### Aakash Technology Innovation Lab
-
-🔹 Built and shipped **20+ production REST APIs**
-
-🔹 Optimized MySQL queries reducing latency by **30%**
-
-🔹 Designed Redis-powered Pricing Engine with **sub-100ms P99 latency**
-
-🔹 Worked on Phoenix ERP serving thousands of students
-
-🔹 Built secure microservices using Spring Security & JWT
-
-🔹 Integrated Kafka-based event-driven workflows
-
----
-
-# 🏆 Achievements
-
-- 🟡 LeetCode Knight (**1901 Rating**)
-- ⭐ CodeChef 4★ (**1837 Rating**)
-- 🔵 Codeforces Expert (**1663 Rating**)
-- 💯 Solved 600+ DSA Problems
-- 🎓 IIIT Allahabad
-
----
-
-# ⚙️ Tech Stack
-
-## 😼 Languages I Speak Better Than English
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,cpp,c,python,javascript,typescript,sql"/>
-
-</div>
-
----
-
-## 🔥 Backend Black Magic
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
-
-</div>
-
-### Backend Expertise
-
-- Spring Boot
-- Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
-- Microservices
-- JUnit 5
-- Mockito
-
----
-
-## 🗄️ Databases & Messaging
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Apache-Kafka-black?style=for-the-badge&logo=apachekafka"/>
-
-</div>
-
----
-
-## ☁️ Cloud & DevOps
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,docker,nginx,git,github,linux,postman"/>
-
-</div>
-
----
-
-## 🤖 AI / GenAI
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Agentic_AI-FF6B6B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/LangChain4j-00C853?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge"/>
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-|----------|-------------|------------|
-| 🤖 **AutoAdvisor AI** | Production-grade LLM application using GPT + RAG + Vector Embeddings | Spring Boot, OpenAI, Redis, AWS ECS |
-| 🔧 **RoadsideGarage** ([Live](https://roadsidegarage.onrender.com)) | Role-based garage booking platform with JWT authentication and booking lifecycle management | Spring Boot, Spring Security, PostgreSQL |
-| 🅿️ **Easy Parking** ([Live](https://eazyparking-v2.vercel.app/)) | Full-stack parking reservation platform with analytics dashboards and slot booking | React, TypeScript, Node.js, Prisma |
-| ☁️ **Phoenix Pricing Engine** | Redis-powered dynamic pricing system serving thousands of course SKUs | Spring Boot, Redis |
-| 📚 **Phoenix ERP Services** | Production APIs and microservices used by Aakash students | Java, Spring Boot, Kafka |
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dhakas9360&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=dhakas9360&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhakas9360&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhakas9360&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🐍 Watch My Contributions Get Devoured
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
----
-
-# 🎯 Currently Learning
-
-- Distributed Systems
-- System Design
-- Event-Driven Architecture
-- Kubernetes
-- Agentic AI
-- Advanced Spring Boot
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ankit-dhaka-b0519a271/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:dhakaankit357@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://github.com/dhakas9360">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://leetcode.com/u/ankitkr14/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode"/>
-</a>
-
-<a href="https://codeforces.com/profile/beastw">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### ⚡ First make it work. Then make it fast. Then make it scale.
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=gradient&customColorList=0,2,30&text=Thanks%20for%20Visiting%20,%20Keep%20Building&fontSize=28&fontColor=ffffff"/>
-
-</div>
+<p><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/footer.svg" width="840" alt="First make it work. Then make it fast. Then make it scale."/></p>
