@@ -15,12 +15,16 @@
 <a href="https://roadsidegarage.onrender.com"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-roadsidegarage.svg" width="400" alt="RoadsideGarage: book a nearby garage and track the repair. Open the live site."/></a>
 <a href="https://eazyparking-v2.vercel.app/"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-easyparking.svg" width="400" alt="Easy Parking: reserve a parking slot online, with analytics for admins. Open the live site."/></a>
 <a href="https://pulsewatch-0j7k.onrender.com"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-pulsewatch.svg" width="400" alt="PulseWatch: watches your APIs and emails you when one starts failing. Open the live site."/></a>
+<a href="https://farmer-book.onrender.com"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-farmerbook.svg" width="400" alt="Farmer Book: farm records and profit for farmers, in Hindi and English. Open the live site."/></a>
+<a href="https://dhakas9360.github.io/Wage_Mangement/"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-wagebook.svg" width="400" alt="Wage Book: one-tap attendance and wages, even without internet. Open the live site."/></a>
 <a href="https://github.com/dhakas9360/autoadvisor-ai"><img src="https://raw.githubusercontent.com/dhakas9360/dhakas9360/main/assets/card-autoadvisor.svg" width="400" alt="AutoAdvisor AI: GPT answers backed by retrieval over vector embeddings. View the code."/></a>
 </p>
 
 - 🔧 **RoadsideGarage** has JWT login, role-based access and a full booking lifecycle. `Spring Boot` `Spring Security` `PostgreSQL` [Code](https://github.com/dhakas9360/Roadsidegarage)
 - 🅿️ **Easy Parking** covers slot booking and analytics dashboards. `React` `TypeScript` `Node.js` `Prisma` [Code](https://github.com/dhakas9360/ParkHub)
 - 📡 **PulseWatch** checks APIs on a schedule, opens an incident after 3 failures in a row and retries failed alert emails. `Java` `Spring Boot` `MySQL` `Flyway` [Code](https://github.com/dhakas9360/API_testor)
+- 🌾 **Farmer Book** keeps each farmer's crops, costs and sales separate, and refuses an older edit when two devices change the same record. `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` [Code](https://github.com/dhakas9360/Farmer_Book)
+- 👷 **Wage Book** saves on the phone first and copies to the cloud when there is internet. `JavaScript` `PWA` `Firebase` [Code](https://github.com/dhakas9360/Wage_Mangement)
 - 🤖 **AutoAdvisor AI** is an LLM application using RAG. `Spring Boot` `OpenAI` `Redis` `AWS ECS` [Code](https://github.com/dhakas9360/autoadvisor-ai)
 
 ## 💼 Software Development Engineer at Aakash Technology Innovation Lab
