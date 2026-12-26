@@ -19,7 +19,7 @@
 </p>
 
 - 🔧 **RoadsideGarage** has JWT login, role-based access and a full booking lifecycle. `Spring Boot` `Spring Security` `PostgreSQL` [Code](https://github.com/dhakas9360/Roadsidegarage)
-- 🅿️ **Easy Parking** covers slot booking and analytics dashboards. `React` `TypeScript` `Node.js` `Prisma` [Code](https://github.com/dhakas9360/se_project)
+- 🅿️ **Easy Parking** covers slot booking and analytics dashboards. `React` `TypeScript` `Node.js` `Prisma` [Code](https://github.com/dhakas9360/ParkHub)
 - 📡 **PulseWatch** checks APIs on a schedule, opens an incident after 3 failures in a row and retries failed alert emails. `Java` `Spring Boot` `MySQL` `Flyway` [Code](https://github.com/dhakas9360/API_testor)
 - 🤖 **AutoAdvisor AI** is an LLM application using RAG. `Spring Boot` `OpenAI` `Redis` `AWS ECS` [Code](https://github.com/dhakas9360/autoadvisor-ai)
 
